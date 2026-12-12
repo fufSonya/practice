@@ -321,7 +321,7 @@ public final class PracticeTests {
             sqlRejected(() -> execute(c, "INSERT INTO measurement_result(sample_id, standard_id, measured_value, measurement_date) VALUES (1, 1, 7, DATE '2026-10-20')"), "23505");
             sqlRejected(() -> execute(c, "INSERT INTO standard(indicator_id, min_value, max_value, valid_from) VALUES (1, 9, 6, DATE '2024-01-01')"), "23514");
             sqlRejected(() -> execute(c, "INSERT INTO standard(indicator_id, min_value, max_value, valid_from) VALUES (1, 6, 9, DATE '2026-10-20')"), "23P01");
-            sqlRejected(() -> execute(c, "DELETE FROM employee WHERE employee_id=103"), "23503");
+            sqlRejected(() -> execute(c, "DELETE FROM employee WHERE employee_id=103"), "23001");
             require(counts(c).equals(before), "БД изменилась");
         });
         test("I-14", "Новое JDBC-соединение: история содержит 4 решения и 2 уведомления", () -> {
