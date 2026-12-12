@@ -31,6 +31,16 @@
                 <configuration>
                     <mainClass>Main</mainClass>
                 </configuration>
+                <executions>
+                    <execution>
+                        <id>checks</id>
+                        <goals><goal>java</goal></goals>
+                        <configuration>
+                            <mainClass>PracticeTests</mainClass>
+                            <classpathScope>test</classpathScope>
+                        </configuration>
+                    </execution>
+                </executions>
             </plugin>
         </plugins>
     </build>
